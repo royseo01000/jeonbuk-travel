@@ -1,0 +1,126 @@
+[
+  {
+    "id": "S11",
+    "city": "전주",
+    "name": "전주한옥마을",
+    "summary": "한옥과 전통문화 시설을 함께 살펴볼 수 있는 관광 공간.",
+    "tags": [
+      "문화",
+      "산책",
+      "사진"
+    ],
+    "url": "https://hanok.jeonju.go.kr/tour/info",
+    "checked_at": "2026-11-23"
+  },
+  {
+    "id": "S12",
+    "city": "전주",
+    "name": "경기전",
+    "summary": "전주한옥마을 공식 소개에 포함된 문화유적.",
+    "tags": [
+      "역사",
+      "문화"
+    ],
+    "url": "https://hanok.jeonju.go.kr/tour/info",
+    "checked_at": "2026-11-23"
+  },
+  {
+    "id": "S13",
+    "city": "전주",
+    "name": "오목대",
+    "summary": "전주한옥마을 공식 소개에 포함된 문화유적.",
+    "tags": [
+      "역사",
+      "사진"
+    ],
+    "url": "https://hanok.jeonju.go.kr/tour/info",
+    "checked_at": "2026-11-23"
+  },
+  {
+    "id": "S14",
+    "city": "전주",
+    "name": "전주향교",
+    "summary": "전주한옥마을 공식 소개에 포함된 문화유적.",
+    "tags": [
+      "역사",
+      "문화",
+      "산책"
+    ],
+    "url": "https://hanok.jeonju.go.kr/tour/info",
+    "checked_at": "2026-11-23"
+  },
+  {
+    "id": "S21",
+    "city": "군산",
+    "name": "군산근대역사박물관",
+    "summary": "군산시 근대문화유산투어에 소개된 박물관.",
+    "tags": [
+      "역사",
+      "문화"
+    ],
+    "url": "https://www.gunsan.go.kr/tour/m2107",
+    "checked_at": "2026-11-23"
+  },
+  {
+    "id": "S22",
+    "city": "군산",
+    "name": "호남관세박물관",
+    "summary": "군산시 근대문화유산투어에 소개된 장소.",
+    "tags": [
+      "역사",
+      "문화"
+    ],
+    "url": "https://www.gunsan.go.kr/tour/m2107",
+    "checked_at": "2026-11-23"
+  },
+  {
+    "id": "S23",
+    "city": "군산",
+    "name": "말랭이마을",
+    "summary": "군산시 근대문화유산투어에 소개된 마을.",
+    "tags": [
+      "산책",
+      "사진"
+    ],
+    "url": "https://www.gunsan.go.kr/tour/m2107",
+    "checked_at": "2026-11-23"
+  },
+  {
+    "id": "S31",
+    "city": "익산",
+    "name": "미륵사지",
+    "summary": "익산시 문화관광에서 소개하는 유적 관광지.",
+    "tags": [
+      "역사",
+      "문화",
+      "사진"
+    ],
+    "url": "https://www.iksan.go.kr/tour/",
+    "checked_at": "2026-11-23"
+  },
+  {
+    "id": "S32",
+    "city": "익산",
+    "name": "왕궁리유적",
+    "summary": "익산시 문화관광에서 소개하는 역사유적.",
+    "tags": [
+      "역사",
+      "문화",
+      "산책"
+    ],
+    "url": "https://www.iksan.go.kr/tour/",
+    "checked_at": "2026-11-23"
+  },
+  {
+    "id": "S33",
+    "city": "익산",
+    "name": "구룡마을 대나무숲",
+    "summary": "익산시 문화관광에서 미륵사지와 함께 소개하는 산책 장소.",
+    "tags": [
+      "산책",
+      "사진"
+    ],
+    "url": "https://www.iksan.go.kr/tour/",
+    "checked_at": "2026-11-23"
+  }
+]
